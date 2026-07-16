@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://6gtg8ya4ko0r"]
+
+[ext_resource type="Texture2D" uid="uid://c0m4hbwf4go6d" path="res://assets/sprites/New Piskel.png" id="1_3vyb7"]
+[ext_resource type="Script" uid="uid://n0ou3hiwwawv" path="res://scripts/player_movement.gd" id="1_g2els"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3vyb7"]
+atlas = ExtResource("1_3vyb7")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_266ky"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3vyb7")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_h1b1k"]
+radius = 8.0
+
+[node name="player" type="CharacterBody2D" unique_id=2008220908]
+script = ExtResource("1_g2els")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2108979569]
+position = Vector2(0, -8)
+sprite_frames = SubResource("SpriteFrames_266ky")
+frame_progress = 0.64843464
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1753190795]
+position = Vector2(0, -8)
+shape = SubResource("CircleShape2D_h1b1k")
