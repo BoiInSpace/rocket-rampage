@@ -1,47 +1,63 @@
 [gd_scene format=3 uid="uid://co2w8ppatnmnc"]
 
 [ext_resource type="PackedScene" uid="uid://6gtg8ya4ko0r" path="res://scenes/player.tscn" id="1_wgevm"]
-[ext_resource type="PackedScene" uid="uid://dtbmb7b0kmlhe" path="res://scenes/objects.tscn" id="2_l8iau"]
-[ext_resource type="Texture2D" uid="uid://bpacr7kg6p5a" path="res://assets/sprites/icon.svg" id="3_hwdor"]
+[ext_resource type="PackedScene" uid="uid://dtbmb7b0kmlhe" path="res://scenes/floor.tscn" id="2_l8iau"]
+[ext_resource type="PackedScene" uid="uid://dye862fp67e5h" path="res://scenes/Objects.tscn" id="3_l8iau"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_266ky"]
-distance = -108.0
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_266ky"]
-size = Vector2(32, 32)
 
 [node name="lvl 1" type="Node2D" unique_id=1790682625]
 y_sort_enabled = true
 
 [node name="player" parent="." unique_id=2008220908 instance=ExtResource("1_wgevm")]
+position = Vector2(-160, 40)
+scale = Vector2(0.72, 0.72)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=862461575]
 zoom = Vector2(3, 3)
 
-[node name="objects" parent="." unique_id=1514559835 instance=ExtResource("2_l8iau")]
+[node name="floor" parent="." unique_id=1514559835 instance=ExtResource("2_l8iau")]
+position = Vector2(0, 104)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="objects" unique_id=793455129]
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="floor" unique_id=793455129]
 shape = SubResource("WorldBoundaryShape2D_266ky")
 
-[node name="objects2" parent="." unique_id=1323751012 instance=ExtResource("2_l8iau")]
+[node name="Objects" parent="." unique_id=1540360515 instance=ExtResource("3_l8iau")]
 position = Vector2(-96, 80)
+scale = Vector2(0.29749316, 0.29749316)
 
-[node name="Sprite2D" type="Sprite2D" parent="objects2" unique_id=590771197]
-position = Vector2(-8, -8)
-scale = Vector2(0.25, 0.25)
-texture = ExtResource("3_hwdor")
+[node name="Objects2" parent="." unique_id=158552796 instance=ExtResource("3_l8iau")]
+position = Vector2(-160, 96)
+scale = Vector2(0.5504018, 0.5504018)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="objects2" unique_id=1373074371]
-position = Vector2(-8, -8)
-shape = SubResource("RectangleShape2D_266ky")
+[node name="Objects9" parent="." unique_id=1627391613 instance=ExtResource("3_l8iau")]
+position = Vector2(-112, -32)
+scale = Vector2(0.4850689, 0.58036476)
 
-[node name="objects3" parent="." unique_id=1867485483 instance=ExtResource("2_l8iau")]
-position = Vector2(56, 96)
+[node name="Objects10" parent="." unique_id=730198158 instance=ExtResource("3_l8iau")]
+position = Vector2(16, 40)
+scale = Vector2(0.28951767, 0.28731653)
 
-[node name="Sprite2D" type="Sprite2D" parent="objects3" unique_id=263895074]
-position = Vector2(-9.536743e-07, -1.9073486e-06)
-scale = Vector2(0.24999999, 0.25000003)
-texture = ExtResource("3_hwdor")
+[node name="Objects3" parent="." unique_id=482201156 instance=ExtResource("3_l8iau")]
+position = Vector2(-40, 56)
+scale = Vector2(0.1904009, 0.1904009)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="objects3" unique_id=859034104]
-shape = SubResource("RectangleShape2D_266ky")
+[node name="Objects6" parent="." unique_id=479121044 instance=ExtResource("3_l8iau")]
+position = Vector2(80, -8)
+scale = Vector2(0.1904009, 0.1904009)
+
+[node name="Objects8" parent="." unique_id=2105569208 instance=ExtResource("3_l8iau")]
+position = Vector2(-40, -32)
+scale = Vector2(0.1904009, 0.1904009)
+
+[node name="Objects7" parent="." unique_id=174202721 instance=ExtResource("3_l8iau")]
+position = Vector2(24, -24)
+scale = Vector2(0.1904009, 0.1904009)
+
+[node name="Objects4" parent="." unique_id=2010375032 instance=ExtResource("3_l8iau")]
+position = Vector2(72, 48)
+scale = Vector2(0.5504018, 0.5504018)
+
+[node name="Objects5" parent="." unique_id=817592633 instance=ExtResource("3_l8iau")]
+position = Vector2(160.00002, 48)
+scale = Vector2(1.0933343, 1.0933343)
