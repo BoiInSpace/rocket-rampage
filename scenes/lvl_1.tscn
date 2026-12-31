@@ -23,7 +23,7 @@ position = Vector2(0, 104)
 shape = SubResource("WorldBoundaryShape2D_266ky")
 
 [node name="Objects" parent="." unique_id=1540360515 instance=ExtResource("3_l8iau")]
-position = Vector2(-96, 80)
+position = Vector2(-96, 72)
 scale = Vector2(0.29749316, 0.29749316)
 
 [node name="Objects2" parent="." unique_id=158552796 instance=ExtResource("3_l8iau")]

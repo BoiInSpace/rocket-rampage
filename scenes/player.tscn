@@ -26,6 +26,7 @@ script = ExtResource("1_g2els")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2108979569]
 position = Vector2(0, -8)
+scale = Vector2(1.0052259, 1.0052259)
 sprite_frames = SubResource("SpriteFrames_266ky")
 frame_progress = 0.64843464
 
