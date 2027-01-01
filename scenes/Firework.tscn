@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://djgf1x3np7fhe"]
+
+[ext_resource type="Texture2D" uid="uid://brtk76kya0tp8" path="res://assets/sprites/Firework_spite.png" id="1_x77fm"]
+[ext_resource type="Script" uid="uid://p8v4w30boeh6" path="res://scripts/gun.gd" id="2_og67c"]
+
+[node name="Firework" type="Node2D" unique_id=1744410589]
+
+[node name="sprite_firework" type="Sprite2D" parent="." unique_id=1310690741]
+texture = ExtResource("1_x77fm")
+offset = Vector2(6, 0)
+script = ExtResource("2_og67c")
+
+[node name="release" type="Marker2D" parent="." unique_id=314976518]
+position = Vector2(6, 0)

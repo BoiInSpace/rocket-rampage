@@ -1,6 +1,5 @@
 extends CharacterBody2D
 #region Variables
-@export var gravity: float = 900.0
 @export var halfGravLimit: float = 40.0
 @export var maxAirFall: float = 160.0
 @export var maxWallFall: float = 40.0
@@ -74,13 +73,13 @@ func _physics_process(delta: float) -> void:
 	#region Gravity
 	if not onGround:
 		if onWall and velocity.y > 0 and wallHold:
-			velocity.y += (gravity + wallFriction) * delta
+			velocity.y += (Global.gravity + wallFriction) * delta
 			maxFall = maxWallFall
 		elif abs(velocity.y) <= halfGravLimit:
-			velocity.y += gravity * delta / 2
+			velocity.y += Global.gravity * delta / 2
 			maxFall = maxAirFall
 		else: 
-			velocity.y += gravity * delta
+			velocity.y += Global.gravity * delta
 			maxFall = maxAirFall
 		velocity.y = min(velocity.y, maxFall)
 	#endregion
