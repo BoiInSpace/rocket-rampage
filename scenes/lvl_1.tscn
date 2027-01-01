@@ -1,8 +1,9 @@
 [gd_scene format=3 uid="uid://co2w8ppatnmnc"]
 
 [ext_resource type="PackedScene" uid="uid://6gtg8ya4ko0r" path="res://scenes/player.tscn" id="1_wgevm"]
+[ext_resource type="PackedScene" uid="uid://cra1ey40bahsm" path="res://scenes/ammo_pack.tscn" id="2_hwdor"]
 [ext_resource type="PackedScene" uid="uid://dtbmb7b0kmlhe" path="res://scenes/floor.tscn" id="2_l8iau"]
-[ext_resource type="PackedScene" uid="uid://dye862fp67e5h" path="res://scenes/Objects.tscn" id="3_l8iau"]
+[ext_resource type="PackedScene" uid="uid://dye862fp67e5h" path="res://scenes/objects.tscn" id="3_l8iau"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_266ky"]
 
@@ -15,6 +16,12 @@ scale = Vector2(0.72, 0.72)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=862461575]
 zoom = Vector2(3, 3)
+
+[node name="Ammo_Pack" parent="." unique_id=1050269680 instance=ExtResource("2_hwdor")]
+position = Vector2(-112, -64)
+
+[node name="Ammo_Pack2" parent="." unique_id=380791903 instance=ExtResource("2_hwdor")]
+position = Vector2(88, 96)
 
 [node name="floor" parent="." unique_id=1514559835 instance=ExtResource("2_l8iau")]
 position = Vector2(0, 104)

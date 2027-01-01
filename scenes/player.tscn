@@ -2,7 +2,8 @@
 
 [ext_resource type="Texture2D" uid="uid://c0m4hbwf4go6d" path="res://assets/sprites/New Piskel.png" id="1_3vyb7"]
 [ext_resource type="Script" uid="uid://n0ou3hiwwawv" path="res://scripts/player_movement.gd" id="1_g2els"]
-[ext_resource type="PackedScene" uid="uid://djgf1x3np7fhe" path="res://scenes/Firework.tscn" id="3_qhqgy"]
+[ext_resource type="PackedScene" uid="uid://djgf1x3np7fhe" path="res://scenes/firework.tscn" id="3_qhqgy"]
+[ext_resource type="PackedScene" uid="uid://dnifejrem07lo" path="res://scenes/ammo_counter.tscn" id="4_dqkch"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_3vyb7"]
 atlas = ExtResource("1_3vyb7")
@@ -22,7 +23,7 @@ animations = [{
 [sub_resource type="CircleShape2D" id="CircleShape2D_h1b1k"]
 radius = 8.0
 
-[node name="player" type="CharacterBody2D" unique_id=2008220908]
+[node name="player" type="CharacterBody2D" unique_id=2008220908 groups=["player"]]
 collision_layer = 2
 script = ExtResource("1_g2els")
 
@@ -38,3 +39,6 @@ shape = SubResource("CircleShape2D_h1b1k")
 
 [node name="Firework" parent="." unique_id=1744410589 instance=ExtResource("3_qhqgy")]
 position = Vector2(0, -8)
+
+[node name="Ammo_Display" parent="." unique_id=1682561688 instance=ExtResource("4_dqkch")]
+position = Vector2(0, -20)

@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://cra1ey40bahsm"]
+
+[ext_resource type="Texture2D" uid="uid://cjvfso4vthdfq" path="res://assets/sprites/Firework_ammo.png" id="1_4tend"]
+[ext_resource type="Script" uid="uid://bis2ql8edsnlb" path="res://scripts/ammo_pack.gd" id="1_eangh"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_eangh"]
+radius = 4.0
+
+[node name="Ammo_Pack" type="Area2D" unique_id=1050269680]
+collision_layer = 0
+collision_mask = 3
+script = ExtResource("1_eangh")
+
+[node name="Ammo_Pack" type="Sprite2D" parent="." unique_id=1544019894]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_4tend")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1496665300]
+scale = Vector2(2, 2)
+shape = SubResource("CircleShape2D_eangh")

@@ -5,7 +5,7 @@
 
 [node name="Firework" type="Node2D" unique_id=1744410589]
 
-[node name="sprite_firework" type="Sprite2D" parent="." unique_id=1310690741]
+[node name="sprite_firework" type="Sprite2D" parent="." unique_id=1310690741 groups=["player"]]
 texture = ExtResource("1_x77fm")
 offset = Vector2(6, 0)
 script = ExtResource("2_og67c")

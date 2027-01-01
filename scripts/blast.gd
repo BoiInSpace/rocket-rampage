@@ -8,5 +8,5 @@ func _ready() -> void:
 	blast_animation.play("explosion")
 
 func _on_body_entered(target: Node2D) -> void:
-	if target.has_method("damage"):
+	if target.has_method("take_damage"):
 		target.take_damage(1)
